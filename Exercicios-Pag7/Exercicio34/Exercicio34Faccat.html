@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Exercício Faccat 34</title>
+  </head>
+
+  <body>
+    <h1>Exercício 34 Faccat</h1>
+
+    <p>Para o seguinte algoritmo:</p>
+
+    <pre>
+início
+  ler x
+  ler y
+  z = (x * y) + 5
+  se z &lt;= 0 então
+    resposta = 'A'
+  senão
+    se z &lt;= 100 então
+      resposta = 'B'
+    senão
+      resposta = 'C'
+  fim_se
+fim_se
+escrever z, resposta
+fim
+    </pre>
+
+    <h2>Teste de Mesa:</h2>
+    <table border="1" cellpadding="5">
+      <tr>
+        <th>X</th>
+        <th>Y</th>
+        <th>Z</th>
+        <th>Resposta</th>
+      </tr>
+      <tr>
+        <td>3</td>
+        <td>2</td>
+        <td>11</td>
+        <td>B</td>
+      </tr>
+      <tr>
+        <td>150</td>
+        <td>3</td>
+        <td>455</td>
+        <td>C</td>
+      </tr>
+      <tr>
+        <td>7</td>
+        <td>-1</td>
+        <td>-2</td>
+        <td>A</td>
+      </tr>
+      <tr>
+        <td>-2</td>
+        <td>5</td>
+        <td>-5</td>
+        <td>A</td>
+      </tr>
+      <tr>
+        <td>50</td>
+        <td>3</td>
+        <td>155</td>
+        <td>C</td>
+      </tr>
+    </table>
+
+    <script src="js/Exercicio34Faccat.js"></script>
+  </body>
+</html>
